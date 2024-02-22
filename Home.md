@@ -1,5 +1,2 @@
-# Welcome to the GrelinTB wiki!
-## Contents
-
-# GrelinTB vikisine hoşgeldiniz!
-## İçerikler
+### Welcome to the GrelinTB wiki!
+### GrelinTB vikisine hoşgeldiniz!
