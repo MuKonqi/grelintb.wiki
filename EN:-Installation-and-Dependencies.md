@@ -1,7 +1,6 @@
 ### Installation
-- Please install wget package.
-- Open terminal.
-- Type this: ```wget https://raw.githubusercontent.com/MuKonqi/grelintb/main/install-grelintb.sh ; chmod +x install-grelintb.sh ; pkexec ./install-grelintb.sh ; rm install-grelintb.sh```
+- Only type this in terminal: ```wget https://raw.githubusercontent.com/MuKonqi/grelintb/main/install-grelintb.sh ; chmod +x install-grelintb.sh ; pkexec ./install-grelintb.sh ; rm install-grelintb.sh```
+- Enjoy GrelinTB!
 ### Dependencies
 - A distribution based on Debian GNU/Linux (apt) or Fedora Linux (dnf) or Solus (eopkg) or Arch Linux (pacman)
 - Minimum screen resolution of 1200x600 for best efficiency
