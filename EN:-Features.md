@@ -1,4 +1,4 @@
-### Sidebar:
+### Sidebar
 - Show app's name, when clicked open this GitHub repository.
 - Show version, when clicked open current versions's changelog.
 - Show developer's name when clicked open developer's website.
@@ -11,22 +11,22 @@
 - Change appearance mode.
 - Change language.
 - Status text.
-### Starting:
+### Starting
 - A nice welcome text or weather forecast and system information.
-### Notes:
+### Notes
 - Create, edit, delete notes and documents.
-### Store: 
+### Store
 - General: Install, reinstall and uninstall some applications.
 - Other: Search, install, reinstall and uninstall any package.
 - DE and WM: Install, reinstall and uninstall some DEs and WMs.
 - systemd Services: Get status, enable, disable, start and stop any service.
-### Tools:
+### Tools
 - Configure Bash.
 - Change the name of the computer.
 - Open file managers with root rights.
 - About some distributions.
 - Calculator.
-### Scripts:
+### Scripts
 - Open Cups configuration page.
 - Open Wine configuration app.
 - Open Grub Customizer.
@@ -36,7 +36,7 @@
 - Update Flatpak packages.
 - Remove unnecessary Flatpak packages.
 - Only for Debian GNU/Linux base: Resolve package errors.
-### Also:
+### Also
 - Auto detect tr_TR locale. If locale tr_TR, set GrelinTB's language Turkish. If not set GrelinTB's language English.
 - Auto detect system appearance.
 - Check GrelinTB updates every Monday.
