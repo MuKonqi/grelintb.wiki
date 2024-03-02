@@ -1,6 +1,7 @@
 ### Kenar Çubuğu
-- Uygulamanın adını göster, tıklandığında bu GitHub deposunu açar.
-- Sürümü göster, tıklandığında mevcut sürümlerin değişiklik günlüğünü açar.
+- Sadece normal sürüm için: Uygulamanın adını göster, tıklandığında bu vikiyi açar.
+- Sadece normal sürüm için: Sürümü göster, tıklandığında mevcut sürümün değişiklik günlüğünü açar.
+- Sadece taşınabilir sürüm için: Uygulamanın adını ve sürümü göster, tıklandığında bu vikiyi açar.
 - Geliştiricinin adını göster, tıklandığında geliştiricinin web sitesini açar.
 - Lisans ve krediler için bir düğme.
 - Güncellemeleri kontrol edin. Yeni sürüm mevcutsa, yeni sürümün değişiklik günlüğünü alın ve yeni sürüme güncelleyin.
