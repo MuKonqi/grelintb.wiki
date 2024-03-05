@@ -1,12 +1,6 @@
 ### Installation
 - Only type this in terminal: ```wget https://raw.githubusercontent.com/MuKonqi/grelintb/main/install-grelintb.sh ; chmod +x install-grelintb.sh ; pkexec ./install-grelintb.sh ; rm install-grelintb.sh```
 - Enjoy GrelinTB!
-### Launching Portable Version
-- Type this in terminal for Debian GNU/Linux based distributions: ```pkexec apt install python3 -y ; wget https://raw.githubusercontent.com/MuKonqi/grelintb/main/grelintb-portable.py ; chmod +x grelintb-portable.py ; ./grelintb-portable.py```
-- Type this in terminal for Fedora Linux based distributions: ```pkexec dnf install python3 -y ; wget https://raw.githubusercontent.com/MuKonqi/grelintb/main/grelintb-portable.py ; chmod +x grelintb-portable.py ; ./grelintb-portable.py```
-- Type this in terminal for Solus distrubution: ```pkexec eopkg install python3 -y ; wget https://raw.githubusercontent.com/MuKonqi/grelintb/main/grelintb-portable.py ; chmod +x grelintb-portable.py ; ./grelintb-portable.py```
-- Type this in terminal for Arch Linux based distributions: ```pkexec pacman -S python --no-confirm ; wget https://raw.githubusercontent.com/MuKonqi/grelintb/main/grelintb-portable.py ; chmod +x grelintb-portable.py ; ./grelintb-portable.py```
-- Enjoy GrelinTB!
 ### Dependencies
 - A distribution based on Debian GNU/Linux (apt) or Fedora Linux (dnf) or Solus (eopkg) or Arch Linux (pacman)
 - Minimum screen resolution of 1200x600 for best efficiency
