@@ -17,26 +17,17 @@
 ### Notes
 - Create, edit, delete notes and documents.
 ### Store
-- General: Install, reinstall and uninstall some applications.
-- Other: Search, install, reinstall and uninstall any package.
-- DE and WM: Install, reinstall and uninstall some DEs and WMs.
-- systemd Services: Get status, enable, disable, start and stop any service.
+- General Applications: Search, install, reinstall, uninstall and update predefined and desired applications.
+- Flatpak Apps: Search, install, reinstall, uninstall and update desired applications.
+- DE and WM: Install, reinstall, uninstall and update some DEs and WMs.
+- General Scripts: Update all packages, perform more complex updates, clear package cache, remove unnecessary packages, fix broken dependencies, show history and list installed packages.
+- Flatpak Scripts: Update all packages, remove unnecessary packages, repair Flatpak installation, show history and list installed packages.
+- systemd Services: Get the status of any service, enable, disable, start and stop it.
 ### Tools
 - Configure Bash.
 - Change the name of the computer.
-- Open file managers with root rights.
 - About some distributions.
 - Calculator.
-### Scripts
-- Open Cups configuration page.
-- Open Wine configuration app.
-- Open Grub Customizer.
-- Update packages.
-- Clear package cache.
-- Remove unnecessary packages.
-- Update Flatpak packages.
-- Remove unnecessary Flatpak packages.
-- Only for Debian GNU/Linux base: Resolve package errors.
 ### Also
 - Auto detect tr_TR locale. If locale tr_TR, set GrelinTB's language Turkish. If not set GrelinTB's language English.
 - Auto detect system appearance.
