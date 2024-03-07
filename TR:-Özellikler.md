@@ -17,26 +17,17 @@
 ### Notlar
 - Notlar ve belgeler oluşturun, düzenleyin, silin.
 ### Mağaza
-- Genel: Bazı uygulamaları yükleyin, yeniden yükleyin ve kaldırın.
-- Diğer: Herhangi bir paketi arayın, yükleyin, yeniden yükleyin ve kaldırın.
-- DE ve WM: Bazı DE'leri ve WM'leri yükleyin, yeniden yükleyin ve kaldırın.
+- Genel Uygulamalar: Ön tanımlı ve istenilen uygulamaları arayın, yükleyin, yeniden yükleyin, kaldırın ve güncelleyin.
+- Flatpak Uygulamaları: İstenilen uygulamaları arayın, yükleyin, yeniden yükleyin, kaldırın ve güncelleyin.
+- DE ve WM: Bazı DE'leri ve WM'leri yükleyin, yeniden yükleyin, kaldırın ve güncelleyin.
+- Genel Betikler: Tüm paketleri güncelleyin, daha karmaşık güncellemeler yapın, paket önbelleğini temizleyin, gereksiz paketleri kaldırın, bozuk bağımlılıkları düzeltin, geçmişi gösterin ve kurulu paketleri listeleyin.
+- Flatpak Betiklerı: Tüm paketleri güncelleyin, gereksiz paketleri kaldırın, Flatpak kurulumunu onarın, geçmişi gösterin ve kurulu paketleri listeleyin.
 - systemd Servisleri: Herhangi bir servisin durumunu alın, etkinleştirin, devre dışı bırakın, başlatın ve durdurun.
 ### Araçlar
 - Bash'i yapılandırın.
 - Bilgisayarın adını değiştirin.
-- Kök haklarıyla dosya yöneticilerini açın.
 - Bazı dağıtımlar hakkında.
 - Hesap makinesi.
-### Betikler
-- Cups yapılandırma sayfasını açın.
-- Wine yapılandırma uygulamasını açın.
-- Grub Customizer'ı açın.
-- Paketleri güncelleyin.
-- Paket önbelleğini temizleyin.
-- Gereksiz paketleri kaldırın.
-- Flatpak paketlerini güncelleyin.
-- Gereksiz Flatpak paketlerini kaldırın.
-- Sadece Debian GNU/Linux tabanı için: Paket hatalarını çözün.
 ### Ayrıca
 - tr_TR yerel ayarını otomatik algıla. Eğer yerel ayar tr_TR ise, GrelinTB'nin dilini Türkçe olarak ayarlayın. Değilse GrelinTB'nin dilini İngilizce olarak ayarlayın.
 - Sistem görünümünü otomatik algıla.
