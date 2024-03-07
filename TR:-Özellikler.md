@@ -4,7 +4,7 @@
 - Sadece taşınabilir sürüm için: Uygulamanın adını ve sürümü göster, tıklandığında bu vikiyi açar.
 - Geliştiricinin adını göster, tıklandığında geliştiricinin web sitesini açar.
 - Lisans ve krediler için bir düğme.
-- Güncellemeleri kontrol edin. Yeni sürüm mevcutsa, yeni sürümün değişiklik günlüğünü alın ve yeni sürüme güncelleyin.
+- Güncellemeleri kontrol edin. Yeni sürüm mevcutsa, yeni sürümün değişiklik günlüğünü alın.
 - GrelinTB'yi sıfırlayın.
 - GrelinTB'yi kaldırın.
 - Başlangıç bilgilerini etkinleştirin/devre dışı bırakın.
