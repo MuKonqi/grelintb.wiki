@@ -3,7 +3,7 @@
 - Sürümü göster, tıklandığında mevcut sürümün değişiklik günlüğünü açar.
 - Geliştiricinin internet sitesini açmak için bir buton.
 - Lisans ve krediler için bir buton.
-- Güncellemeleri kontrol edin. Yeni sürüm mevcutsa, yeni sürümün değişiklik günlüğünü alın.
+- Güncellemeleri kontrol edin. Yeni sürüm mevcutsa, yeni sürümün değişiklik günlüğünü alın ve yeni sürüme güncelleyin.
 - GrelinTB'yi sıfırlayın.
 - GrelinTB'yi kaldırın.
 - Başlangıç bilgilerini etkinleştirin/devre dışı bırakın.
