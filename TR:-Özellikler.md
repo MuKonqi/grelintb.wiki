@@ -1,9 +1,8 @@
 ### Kenar Çubuğu
 - Sadece normal sürüm için: Uygulamanın adını göster, tıklandığında bu vikiyi açar.
-- Sadece normal sürüm için: Sürümü göster, tıklandığında mevcut sürümün değişiklik günlüğünü açar.
-- Sadece taşınabilir sürüm için: Uygulamanın adını ve sürümü göster, tıklandığında bu vikiyi açar.
-- Geliştiricinin adını göster, tıklandığında geliştiricinin web sitesini açar.
-- Lisans ve krediler için bir düğme.
+- Sürümü göster, tıklandığında mevcut sürümün değişiklik günlüğünü açar.
+- Geliştiricinin internet sitesini açmak için bir buton.
+- Lisans ve krediler için bir buton.
 - Güncellemeleri kontrol edin. Yeni sürüm mevcutsa, yeni sürümün değişiklik günlüğünü alın.
 - GrelinTB'yi sıfırlayın.
 - GrelinTB'yi kaldırın.
