@@ -3,7 +3,7 @@
 - Show version, when clicked open current version's changelog.
 - A button for opening developer's website.
 - A button for license and credits.
-- Control updates. If new version available, get the changelog of the new version.
+- Control updates. If new version available, get the changelog of the new version and update to new version.
 - Reset GrelinTB.
 - Uninstall GrelinTB.
 - Enable/disable startup informations.
