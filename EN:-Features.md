@@ -1,8 +1,7 @@
 ### Sidebar
 - Only for normal version: Show application's name, when clicked open this wiki.
-- Only for normal version: Show version, when clicked open current version's changelog.
-- Only for portable version: Show application's name and version, when clicked open this wiki.
-- Show developer's name when clicked open developer's website.
+- Show version, when clicked open current version's changelog.
+- A button for opening developer's website.
 - A button for license and credits.
 - Control updates. If new version available, get the changelog of the new version.
 - Reset GrelinTB.
