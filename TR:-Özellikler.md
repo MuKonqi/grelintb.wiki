@@ -13,7 +13,7 @@
 - Durum metni.
 ### Başlangıç
 - Güzel bir karşılama metni veya hava durumu ve sistem bilgileri.
-### Notlar
+### Notlar ve Belgeler
 - Notlar ve belgeler oluşturun, düzenleyin, silin.
 ### Mağaza
 - Genel Uygulamalar: Ön tanımlı ve istenilen uygulamaları arayın, yükleyin, yeniden yükleyin, kaldırın ve güncelleyin.
