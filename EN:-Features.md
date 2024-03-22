@@ -11,17 +11,17 @@
 - Change appearance mode.
 - Change language.
 - Status text.
-### Starting
+### Startup
 - A nice welcome text or weather forecast and system information.
-### Notes
+### Notes and Documents
 - Create, edit, delete notes and documents.
 ### Store
 - General Applications: Search, install, reinstall, uninstall and update predefined and desired applications.
 - Flatpak Apps: Search, install, reinstall, uninstall and update desired applications.
-- DE and WM: Install, reinstall, uninstall and update some DEs and WMs.
+- Desktop Environments and Window Managers: Install, reinstall, uninstall and update some desktop environemtns and window managers.
 - General Scripts: Update all packages, perform more complex updates, clear package cache, remove unnecessary packages, fix broken dependencies, show history and list installed packages.
 - Flatpak Scripts: Update all packages, remove unnecessary packages, repair Flatpak installation, show history and list installed packages.
-- systemd Services: Get the status of any service, enable, disable, start and stop it.
+- Systemd Services: Get the status of any service, enable, disable, start and stop it.
 ### Tools
 - Configure Bash.
 - Change the name of the computer.
