@@ -6,7 +6,6 @@
 - Control updates. If new version available, get the changelog of the new version and update to new version.
 - Reset GrelinTB.
 - Uninstall GrelinTB.
-- Enable/disable startup informations.
 - Change color theme.
 - Change appearance mode.
 - Change language.
