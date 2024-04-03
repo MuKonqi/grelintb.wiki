@@ -12,9 +12,9 @@
 - Change language.
 - Status text.
 ### Startup
-- A nice welcome text or weather forecast and system information.
+- Various informations (weather forecast, system, usages, tempatures).
 ### Notes and Documents
-- Create, edit, delete notes and documents.
+- Create, edit, rename, delete notes and documents.
 ### Store
 - General Applications: Search, install, reinstall, uninstall and update predefined and desired applications.
 - Flatpak Apps: Search, install, reinstall, uninstall and update desired applications.
