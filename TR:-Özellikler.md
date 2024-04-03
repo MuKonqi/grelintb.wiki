@@ -6,15 +6,14 @@
 - Güncellemeleri kontrol edin. Yeni sürüm mevcutsa, yeni sürümün değişiklik günlüğünü alın ve yeni sürüme güncelleyin.
 - GrelinTB'yi sıfırlayın.
 - GrelinTB'yi kaldırın.
-- Başlangıç bilgilerini etkinleştirin/devre dışı bırakın.
 - Renk temasını değiştirin.
 - Görünüm modunu değiştirin.
 - Dil değiştirme.
 - Durum metni.
 ### Başlangıç
-- Güzel bir karşılama metni veya hava durumu ve sistem bilgileri.
+- Çeşitli bilgiler (hava durumu, sistem, kullanımlar, fanlar, sıcaklıklar, batarya).
 ### Notlar ve Belgeler
-- Notlar ve belgeler oluşturun, düzenleyin, silin.
+- Notlar ve belgeler oluşturun, düzenleyin, yeniden adlandırın, silin.
 ### Mağaza
 - Genel Uygulamalar: Ön tanımlı ve istenilen uygulamaları arayın, yükleyin, yeniden yükleyin, kaldırın ve güncelleyin.
 - Flatpak Uygulamaları: İstenilen uygulamaları arayın, yükleyin, yeniden yükleyin, kaldırın ve güncelleyin.
