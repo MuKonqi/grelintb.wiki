@@ -11,7 +11,7 @@
 - Change language.
 - Status text.
 ### Startup
-- Various informations (weather forecast, system, usages, tempatures).
+- Various informations (weather forecast, system, usages, fans, tempatures, battery).
 ### Notes and Documents
 - Create, edit, rename, delete notes and documents.
 ### Store
