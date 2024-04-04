@@ -11,7 +11,6 @@
 - xdg-utils (genellikle yüklü olarak gelir, ayrıca paket adı: `xdg-utils`)
 - pkexec (genellikle yüklü olarak gelir, ayrıca paket adı: `pkexec`)
 - Bir pkexec ajanı (genellikle DE'lerle birlikte yüklü olarak gelir, değilse lütfen bir ajan yükleyin)
-- neofetch (paket adı: `neofetch`)
 - lolcat (paket adı: `lolcat`)
 - python3 (paket adı: `python3`)
 - pip (paket adı: genellikle `pip`)
