@@ -12,7 +12,7 @@
 - pkexec (genellikle yüklü olarak gelir, ayrıca paket adı: `pkexec`)
 - Bir pkexec ajanı (genellikle DE'lerle birlikte yüklü olarak gelir, değilse lütfen bir ajan yükleyin)
 - lolcat (paket adı: `lolcat`)
-- python3 (paket adı: `python3`)
+- python3 (paket adı: genellikle `python3`)
 - pip (paket adı: genellikle `pip`)
 - CustomTkinter (pip yükledikten sonra şu komutu çalıştırın: `pip install customtkinter`)
 - Tkinter (paket adı: `python3-tk` (Debian GNU/Linux tabanlı) veya `python3-tkinter` (Fedora Linux ve Solus tabanlı) veya `tk` (Arch Linux tabanlı))
