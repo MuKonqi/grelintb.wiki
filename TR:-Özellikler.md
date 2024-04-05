@@ -22,7 +22,7 @@
 - Flatpak Betiklerı: Tüm paketleri güncelleyin, gereksiz paketleri kaldırın, Flatpak kurulumunu onarın, geçmişi gösterin ve kurulu paketleri listeleyin.
 - systemd Servisleri: Herhangi bir servisin durumunu alın, etkinleştirin, devre dışı bırakın, başlatın ve durdurun.
 ### Araçlar
-- Bash'i yapılandırın.
+- Bash'i ve Zsh'ı yapılandırın.
 - Bilgisayarın adını değiştirin.
 - Bazı dağıtımlar hakkında.
 - Hesap makinesi.
