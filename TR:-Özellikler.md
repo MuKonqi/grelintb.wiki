@@ -9,7 +9,7 @@
 - Renk temasını değiştirin.
 - Görünüm modunu değiştirin.
 - Dil değiştirme.
-- Durum metni.
+- Durum butonu.
 ### Başlangıç
 - Çeşitli bilgiler (hava durumu, sistem, kullanımlar, fanlar, sıcaklıklar, batarya).
 ### Notlar ve Belgeler
