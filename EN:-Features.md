@@ -9,7 +9,7 @@
 - Change color theme.
 - Change appearance mode.
 - Change language.
-- Status text.
+- Status button.
 ### Startup
 - Various informations (weather forecast, system, usages, fans, tempatures, battery).
 ### Notes and Documents
@@ -22,7 +22,7 @@
 - Flatpak Scripts: Update all packages, remove unnecessary packages, repair Flatpak installation, show history and list installed packages.
 - Systemd Services: Get the status of any service, enable, disable, start and stop it.
 ### Tools
-- Configure Bash.
+- Configure Bash and Zsh.
 - Change the name of the computer.
 - About some distributions.
 - Calculator.
