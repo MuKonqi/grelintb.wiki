@@ -5,13 +5,12 @@
 ``wget https://raw.githubusercontent.com/MuKonqi/grelintb/main/install-grelintb.sh ; chmod +x install-grelintb.sh ; sudo ./install-grelintb.sh ; rm install-grelintb.sh``
 ### Bağımlılıklar
 - Debian GNU/Linux (apt) veya Fedora Linux (dnf) veya Solus (eopkg) veya Arch Linux (pacman) tabanlı bir dağıtım
-- En iyi verim için minimum 1200x600 ekran çözünürlüğü
+- Minimum 960x540 ekran çözünürlüğü
 - Bazı özellikler için systemd
 - curl (genellikle yüklü olarak gelir, ayrıca paket adı: `curl`)
 - xdg-utils (genellikle yüklü olarak gelir, ayrıca paket adı: `xdg-utils`)
 - pkexec (genellikle yüklü olarak gelir, ayrıca paket adı: `pkexec`)
 - Bir pkexec ajanı (genellikle DE'lerle birlikte yüklü olarak gelir, değilse lütfen bir ajan yükleyin)
-- lolcat (paket adı: `lolcat`)
 - python3 (paket adı: genellikle `python3`)
 - pip (paket adı: genellikle `pip`)
 - CustomTkinter (pip yükledikten sonra şu komutu çalıştırın: `pip install customtkinter`)
