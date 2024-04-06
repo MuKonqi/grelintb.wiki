@@ -14,7 +14,7 @@
 - Status button.
 ## Startup
 - Various informations (weather forecast, system, usages, fans, tempatures, battery).
-### Notes and Documents
+## Notes and Documents
 - Create, edit, rename, delete notes and documents.
 ## Store
 - General Applications: Search, install, reinstall, uninstall and update predefined and desired applications.
