@@ -1,4 +1,3 @@
-# GrelinTB
 - Welcome to GrelinTB's wiki!
 ## Features
 ### Sidebar
