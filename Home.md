@@ -13,28 +13,27 @@
 - A list for Changing language (English, Turkish).
 - A button for showing status. If some processes are working, it opens a new window for displaying all processes with time if not it shows a warning message.
 ## Startup
-- Show warious informations (weather forecast, system, usages, fans, tempatures, battery).
-- Refresh these informations.
+- Showing warious informations (weather forecast, system, usages, fans, tempatures, battery).
+- Refreshing these informations.
 ## Notes and Documents
-- Create, edit, rename, delete notes or any documents.
+- Creating, editing, renaming, deleting notes or any documents.
 ## Store
-- General Applications: Search, install, reinstall, uninstall and update predefined and desired applications.
-- Flatpak Apps: Search, install, reinstall, uninstall and update desired applications.
-- Desktop Environments and Window Managers: Install, reinstall, uninstall and update some desktop environemtns and window managers.
-- General Scripts: Update all packages, perform more complex updates, clear package cache, remove unnecessary packages, fix broken dependencies, show history and list installed packages.
-- Flatpak Scripts: Update all packages, remove unnecessary packages, repair Flatpak installation, show history and list installed packages.
-- Systemd Services: Get the status of any service, enable, disable, start and stop it.
+- Traditional Applications: Searching, installing, reinstalling, uninstalling and updating predefined and desired applications.
+- Flatpak Applications: Searching, installing, reinstalling, uninstalling and updating desired applications.
+- Desktop Environments and Window Managers: Installing, reinstalling, uninstalling and updating some desktop environemtns and window managers.
+- Traditional Scripts: Updating all packages, making more complex updates, clearing package cache, removing unnecessary packages, fixing broken dependencies, showing history and listing installed packages.
+- Flatpak Scripts: Updating all packages, removing unnecessary packages, repairing Flatpak installation, showing history and listing installed packages.
+- Systemd Services: Getting the status of any service or enabling, disabling, starting and stopping it.
 ## Tools
-- Configure Bash and Zsh.
-- Change the name of the computer.
-- Show some informations about some distributions.
-- A basic calculator.
+- Configuring Bash and Zsh.
+- Changing the name of the computer.
+- Showing some informations about some distributions.
+- Making simple math operations (basic calculator).
 ## Also
-- Auto detect tr_TR locale. If locale tr_TR, set GrelinTB's language Turkish. If not set GrelinTB's language English.
-- Auto detect system appearance.
+- GrelinTB can auto detect tr_TR locale when there is no config related with language setting. If locale tr_TR, set GrelinTB's language Turkish. If not set GrelinTB's language English.
+- GrelinTB can synchronize with the system theme (dark or light) when appearance setted to system.
 - Check GrelinTB updates every Monday.
 - Some parameters for terminal. Tip: Help page for all parameters: `grelintb help`
-- Maybe more...
 # Why GrelinTB is better than MetterXP?
 - GrelinTB's UI is good and simpler. MetterXP has very bad UI and it buggy.
 - GrelinTB doesn't have so many themes but it has light and dark mode with 3 theme option.
