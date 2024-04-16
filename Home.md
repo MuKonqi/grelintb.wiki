@@ -4,7 +4,7 @@
 - Only for normal version: Show application's name, when clicked open this wiki.
 - Show version, when clicked open current version's changelog.
 - A button for opening developer's website.
-- A button for license and credits.
+- A button for license and credit.
 - Control updates. If new version available, get the changelog of the new version and update to new version.
 - Reset GrelinTB.
 - Uninstall GrelinTB.
